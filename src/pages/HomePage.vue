@@ -121,6 +121,7 @@ onUnmounted(() => clearTimeout(copyTimer));
       <div class="filters" role="group" :aria-label="t('species_filter')">
         <button v-for="[key, label] in FILTERS" :key="key" type="button" :aria-pressed="String(filter === key)" @click="setFilter(key)">{{ t(label) }}</button>
       </div>
+      <div class="species-layout">
       <div id="species" class="species" role="group" :aria-label="t('species_pick')">
         <button v-for="s in list" :key="s[0]" type="button" class="tile" :aria-pressed="String(s[0] === selected)" @click="selected = s[0]">
           <div class="pic"><img :src="imageOf(s[0])" alt="" loading="lazy"></div>
@@ -140,6 +141,7 @@ onUnmounted(() => clearTimeout(copyTimer));
           </template>
         </div>
       </article>
+      </div>
     </section>
 
     <section aria-labelledby="life-title">
@@ -226,7 +228,7 @@ onUnmounted(() => clearTimeout(copyTimer));
 
 <style>
 /* Layout: a full-screen night sky with a floating bar on top, a strip of numbers over its lower edge, then
-   one column of card sections; species as small picture tiles with one detail panel. */
+   one column of card sections; species as picture tiles left with a sticky detail panel right. */
 :where(.page-home) p { margin: 0; }
 
 
@@ -281,7 +283,8 @@ onUnmounted(() => clearTimeout(copyTimer));
 :where(.page-home) .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1rem; }
 :where(.page-home) .filters button { font: inherit; font-size: 1rem; padding: 0.4rem 1rem; border-radius: 3px; background: var(--panel); color: var(--muted); border: 1px solid var(--line); cursor: pointer; }
 :where(.page-home) .filters button[aria-pressed="true"] { color: var(--ink); border-color: var(--gold); }
-:where(.page-home) .species { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 10px; }
+:where(.page-home) .species-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+:where(.page-home) .species { display: grid; grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr)); gap: 10px; }
 :where(.page-home) .tile { display: flex; flex-direction: column; justify-content: flex-start; font: inherit; color: var(--ink); text-align: center; background: var(--panel); border: 1px solid var(--line); border-radius: 3px; padding: 0.6rem 0.6rem 0.8rem; cursor: pointer; transition: border-color 0.15s, background 0.15s; }
 :where(.page-home) .tile:hover { border-color: var(--line-gold); }
 :where(.page-home) .tile[aria-pressed="true"] { border-color: var(--gold); background: var(--panel-2); }
@@ -290,10 +293,12 @@ onUnmounted(() => clearTimeout(copyTimer));
 :where(.page-home) .tile img { position: absolute; inset: 6%; width: 88%; height: 88%; object-fit: contain; }
 :where(.page-home) .tile b { display: block; font-weight: 600; margin-top: 0.45rem; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto; }
 :where(.page-home) .tile small { color: var(--muted); font-size: 0.85rem; }
-:where(.page-home) .detail { margin-top: 12px; display: grid; grid-template-columns: 0.9fr 1fr 1.1fr; gap: 1.8rem; align-items: center; background: var(--panel); border: 1px solid var(--line-gold); border-radius: var(--radius); padding: 1.6rem; }
-:where(.page-home) .detail .pic { position: relative; aspect-ratio: 4 / 3; border-radius: 3px; background: radial-gradient(circle at 50% 65%, rgba(201, 216, 191, 0.2), transparent 70%), var(--leather); display: grid; place-items: center; overflow: hidden; }
+:where(.page-home) .detail { position: sticky; top: 5.5rem; display: grid; grid-template-columns: 1fr; gap: 1rem; align-content: start; background: var(--panel); border: 1px solid var(--line-gold); border-radius: var(--radius); padding: 1.6rem; }
+:where(.page-home) .detail .pic { position: relative; aspect-ratio: 16 / 10; border-radius: 3px; background: radial-gradient(circle at 50% 65%, rgba(201, 216, 191, 0.2), transparent 70%), var(--leather); display: grid; place-items: center; overflow: hidden; }
 :where(.page-home) .detail .pic img { position: absolute; inset: 4%; width: 92%; height: 92%; object-fit: contain; }
 :where(.page-home) .detail h3 { font-size: 2.2rem; }
+:where(.page-home) .species-layout .cls { margin: 0.4rem 0 0.6rem; }
+:where(.page-home) .species-layout .detail .pic { aspect-ratio: auto; height: clamp(10rem, 30vh, 17rem); }
 :where(.page-home) .cls { display: inline-block; margin: 0.5rem 0 0.8rem; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; border: 1px solid var(--line-gold); border-radius: 3px; padding: 0.1rem 0.7rem; color: var(--gold); }
 :where(.page-home) .cls.herbivore { color: var(--moss); border-color: rgba(var(--moss-rgb), 0.45); }
 :where(.page-home) .cls.omnivore { color: var(--amber); border-color: rgba(var(--amber-rgb), 0.45); }
@@ -372,8 +377,12 @@ onUnmounted(() => clearTimeout(copyTimer));
 @media (max-width: 1080px) {
     :where(.page-home) .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     :where(.page-home) .road { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    :where(.page-home) .detail { grid-template-columns: 1fr 1fr; }
-    :where(.page-home) .detail .pic { grid-column: span 2; max-height: 16rem; }
+}
+@media (max-width: 860px) {
+    :where(.page-home) .species-layout { grid-template-columns: 1fr; }
+    :where(.page-home) .species { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); }
+    :where(.page-home) .detail { position: static; grid-template-columns: 1fr 1fr; }
+    :where(.page-home) .species-layout .detail .pic { grid-column: span 2; height: 16rem; }
 }
 @media (max-width: 720px) {
     :where(.page-home) .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: -3rem; }
