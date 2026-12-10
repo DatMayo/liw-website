@@ -238,6 +238,7 @@ export default {
 <li><strong>Raubtiere</strong> bemerken dich derzeit bis etwa 80 m, wenn du für sie Beute bist. Wölfe und Kojoten teilen ihre Aggression und greifen gemeinsam an.</li>
 <li><strong>Große Pflanzenfresser</strong> werden langsam unruhig, wenn du in ihrem Blickfeld bist – dann stürmen sie einmal an und fliehen.</li>
 <li>Ist die Aggression voll, greift das Tier an. Entfernst du dich, sinkt sie wieder.</li>
+<li><strong>Anpirschen</strong> (<kbd>N</kbd>, jedes Tier): Du gehst nur noch, Wildtiere bemerken dich erst auf etwa halbe Entfernung, und dein erster Angriff daraus trifft rund 30 % härter – er beendet das Pirschen. Es endet auch mit <kbd>N</kbd>, beim Schwimmen, Ausruhen oder wenn du am Boden liegst.</li>
 <li>Mit guter <strong>Tarnung</strong> (Attribut, Fähigkeiten wie „Leise Pfoten“, Effekte wie „Lauern“ oder „Schatten“) bemerken dich Tiere erst viel später. Kleine Arten sind von Natur aus unauffälliger.</li>
 </ul>
 <p>Wilde Bisse verletzen dich wie Spielerangriffe und können <a href="#disease-rabies">Tollwut</a> übertragen.</p>
@@ -264,6 +265,7 @@ export default {
 <li><strong>Predators</strong> currently notice you up to about 80 m if you are prey to them. Wolves and coyotes share their aggression and attack together.</li>
 <li><strong>Large herbivores</strong> slowly get restless while you are in their field of view – then they charge once and flee.</li>
 <li>When aggression is full, the animal attacks. If you move away, it drops again.</li>
+<li><strong>Stalking</strong> (<kbd>N</kbd>, every animal): you only walk, wild animals notice you only at about half the distance, and your first attack out of it hits about 30 % harder – it ends the stalk. It also ends with <kbd>N</kbd>, when you swim, rest or are downed.</li>
 <li>With good <strong>stealth</strong> (attribute, skills such as "Silent Paws", effects such as "Stalk" or "Shadow") animals notice you much later. Small species are less conspicuous by nature.</li>
 </ul>
 <p>Wild bites hurt you like player attacks and can carry <a href="#disease-rabies">rabies</a>.</p>

@@ -189,7 +189,7 @@ export default {
         {
             id: 'hud-messages',
             title: { de: 'Hinweise und Meldungen', en: 'Hints and messages' },
-            tags: { de: 'meldung nachricht benachrichtigung hinweis banner tagebuch fährte instinkt toast verlauf verpasst ton töne sound f6', en: 'message notification hint banner journal trail instinct toast history missed tone sound f6' },
+            tags: { de: 'meldungen kapitel tierbuch liste meldung nachricht benachrichtigung hinweis banner tagebuch fährte instinkt toast verlauf verpasst ton töne sound f6', en: 'message notification hint banner journal trail instinct toast history missed tone sound f6' },
             de: `<p><b>Hinweise unten in der Mitte</b> zeigen, was du gerade tun kannst, mit der passenden Taste, z. B. „Fressen“ an einem Kadaver, „Aufhelfen“ bei einem niedergestreckten Tier oder „Gedenkstein lesen“. Dauert eine Aktion, füllt sich darunter ein Balken.</p>
 <p><b>Meldungen</b> gibt es in mehreren Arten:</p>
 <table class="hb-table">
@@ -202,7 +202,7 @@ export default {
 <tr><td>Banner</td><td>große Momente: neue Stufe, Reviere, Jahreszeitenwechsel</td></tr>
 </tbody>
 </table>
-<p><b>Meldung verpasst?</b> Mit <kbd>F6</kbd> öffnest du den <b>Meldungsverlauf</b> mit den letzten 30 Meldungen. Wichtige Meldungen (Einladungen, Herausforderungen, Warnungen, Admin-Nachrichten) spielen außerdem einen kurzen Ton.</p>
+<p><b>Meldung verpasst?</b> Mit <kbd>F6</kbd> öffnest du den <b>Meldungsverlauf</b> mit den letzten 30 Meldungen. Alle Meldungen deines Tieres findest du außerdem im Tierbuch im Kapitel <b>„Meldungen“</b>: die neueste oben, mit „gerade eben“, „vor 7 Min.“ usw. und der Uhrzeit. Die letzten 100 bleiben pro Tier auf deinem PC gespeichert, auch über das Ausloggen hinaus. Wichtige Meldungen (Einladungen, Herausforderungen, Warnungen, Admin-Nachrichten) spielen außerdem einen kurzen Ton.</p>
 <p>Die Hinweise unten, den Hinweis zum Fressen und Trinken und die Töne kannst du in den <a href="#hud-settings">Einstellungen</a> abschalten.</p>`,
             en: `<p><b>Hints at the bottom centre</b> show what you can do right now, with the matching key, e.g. “Eat” at a carcass, “Help up” next to a downed animal or “Read memorial stone”. If an action takes time, a bar fills up below.</p>
 <p>There are several kinds of <b>messages</b>:</p>
@@ -216,7 +216,7 @@ export default {
 <tr><td>Banner</td><td>big moments: new level, territories, change of season</td></tr>
 </tbody>
 </table>
-<p><b>Missed a message?</b> <kbd>F6</kbd> opens the <b>notification history</b> with the last 30 messages. Important messages (invitations, challenges, warnings, admin messages) also play a short tone.</p>
+<p><b>Missed a message?</b> <kbd>F6</kbd> opens the <b>notification history</b> with the last 30 messages. You also find every message of your animal in the animal book, chapter <b>“Notifications”</b>: newest first, with “just now”, “7 min ago” and so on plus the time. The last 100 are kept per animal on your PC, also after logging out. Important messages (invitations, challenges, warnings, admin messages) also play a short tone.</p>
 <p>You can switch off the hints at the bottom, the eat/drink hint and the tones in the <a href="#hud-settings">settings</a>.</p>`,
         },
         {

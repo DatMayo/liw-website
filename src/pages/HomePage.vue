@@ -199,7 +199,7 @@ onUnmounted(() => clearTimeout(copyTimer));
         <div class="phase done"><span class="tag">{{ t('ph_done') }}</span><h3>{{ t('ph0_h') }}</h3><p>{{ t('ph0') }}</p></div>
         <div class="phase now"><span class="tag">{{ t('ph_test') }}</span><h3>{{ t('ph1_h') }}</h3><p>{{ t('ph1') }}</p></div>
         <div class="phase now"><span class="tag">{{ t('ph_test') }}</span><h3>{{ t('ph2_h') }}</h3><p>{{ t('ph2') }}</p></div>
-        <div class="phase"><span class="tag">{{ t('ph_planned') }}</span><h3>{{ t('ph3_h') }}</h3><p>{{ t('ph3') }}</p></div>
+        <div class="phase now"><span class="tag">{{ t('ph_test') }}</span><h3>{{ t('ph3_h') }}</h3><p>{{ t('ph3') }}</p></div>
         <div class="phase"><span class="tag">{{ t('ph_planned') }}</span><h3>{{ t('ph4_h') }}</h3><p>{{ t('ph4') }}</p></div>
       </div>
       <p class="dev-more"><span>{{ t('dev_more') }}</span> <SiteLink class="btn" to="/kulissen">{{ t('cta_scenes') }}</SiteLink></p>

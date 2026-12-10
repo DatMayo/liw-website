@@ -262,7 +262,8 @@ export default {
             id: 'start-first-steps',
             title: { de: 'Deine ersten Minuten', en: 'Your first minutes' },
             tags: { de: 'anfang tutorial tipps einsteiger checkliste neu', en: 'beginning tutorial tips beginner checklist new' },
-            de: `<p>Eine kleine Checkliste für den Anfang:</p>
+            de: `<p>Ein neues Tier führt dich das <b>Tutorial „Erste Schritte“</b> durch das Wichtigste: Links erscheint eine Karte mit dem nächsten Schritt (Trinken, Fressen, Ausruhen, Sinne, ein Emote, das Charaktermenü, ein Stück erkunden), der passende Teil des HUD leuchtet auf, und sobald du den Schritt machst, kommt der nächste. Am Ende gibt es Erfahrung und Ruhm. Abschalten oder neu starten kannst du es im Charaktermenü unter Einstellungen → „Erste Schritte (Tutorial)“.</p>
+<p>Eine kleine Checkliste für den Anfang:</p>
 <ol>
 <li><b>Schau aufs HUD.</b> Unten links siehst du Ringe für Gesundheit, Ausdauer, Hunger, Durst, Ruhe und Temperatur. Halte <kbd>Alt</kbd>, um alle zu sehen (siehe <a href="#hud-rings">Ringe</a>).</li>
 <li><b>Trink.</b> Lauf an ein Gewässer und halte <kbd>E</kbd>.</li>
@@ -274,7 +275,8 @@ export default {
 <li><b>Schau in deine Aufgaben</b> mit <kbd>K</kbd>: Tägliche Quests bringen Erfahrung (siehe <a href="#quests">Aufgaben</a>).</li>
 </ol>
 <p>Alle Tasten auf einen Blick: <a href="/tasten">Tastenbelegung</a>.</p>`,
-            en: `<p>A small checklist for the start:</p>
+            en: `<p>A new animal is led through the basics by the <b>“First steps” tutorial</b>: a card on the left shows the next step (drink, eat, rest, senses, an emote, the character menu, a short walk), the matching part of the HUD lights up, and as soon as you do the step the next one follows. At the end you get experience and fame. You can switch it off or start it again in the character menu under Settings → “First steps (tutorial)”.</p>
+<p>A small checklist for the start:</p>
 <ol>
 <li><b>Look at the HUD.</b> At the bottom left you see rings for health, stamina, hunger, thirst, rest and temperature. Hold <kbd>Alt</kbd> to see all of them (see <a href="#hud-rings">Rings</a>).</li>
 <li><b>Drink.</b> Walk to some water and hold <kbd>E</kbd>.</li>
