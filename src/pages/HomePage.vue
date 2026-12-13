@@ -202,7 +202,6 @@ onUnmounted(() => clearTimeout(copyTimer));
         <div class="phase now"><span class="tag">{{ t('ph_test') }}</span><h3>{{ t('ph1_h') }}</h3><p>{{ t('ph1') }}</p></div>
         <div class="phase now"><span class="tag">{{ t('ph_test') }}</span><h3>{{ t('ph2_h') }}</h3><p>{{ t('ph2') }}</p></div>
         <div class="phase now"><span class="tag">{{ t('ph_test') }}</span><h3>{{ t('ph3_h') }}</h3><p>{{ t('ph3') }}</p></div>
-        <div class="phase"><span class="tag">{{ t('ph_planned') }}</span><h3>{{ t('ph4_h') }}</h3><p>{{ t('ph4') }}</p></div>
       </div>
       <p class="dev-more"><span>{{ t('dev_more') }}</span> <SiteLink class="btn" to="/kulissen">{{ t('cta_scenes') }}</SiteLink></p>
     </section>
@@ -347,7 +346,7 @@ onUnmounted(() => clearTimeout(copyTimer));
 :where(.page-home) .rules span { color: var(--muted); font-size: 1rem; }
 
 /* Roadmap */
-:where(.page-home) .road { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+:where(.page-home) .road { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 :where(.page-home) .dev-more { margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem; color: var(--soft); }
 :where(.page-home) .phase { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; position: relative; }
 :where(.page-home) .phase::before { content: ''; display: block; height: 4px; border-radius: 3px; background: rgba(var(--ink-rgb), 0.1); margin-bottom: 1rem; }
