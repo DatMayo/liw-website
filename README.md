@@ -163,7 +163,6 @@ Inhaltsverzeichnis. Deep Links wie `/handbuch#life-memorials` funktionieren beim
 
 ## Offen
 
-- Regeln (Vorschlag, durch die echten ersetzen)
 - Screenshots aus dem Spiel (Hintergrund oben, je Art)
 
 ## Voice: LiW Voice und Plugin

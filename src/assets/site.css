@@ -82,12 +82,21 @@ h1, h2, h3 { font-family: var(--display); font-weight: normal; line-height: 1.05
     background: rgba(26, 36, 29, 0.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
     transition: background 0.2s;
 }
-.bar.scrolled { background: rgba(26, 36, 29, 0.98); }
+.bar.scrolled, .bar.open { background: rgba(26, 36, 29, 0.98); }
 .mark { display: flex; align-items: center; gap: 0.6rem; color: var(--ink); text-decoration: none; font-family: var(--display); font-size: 1.2rem; letter-spacing: 0.12em; white-space: nowrap; }
 .mark img { display: block; width: 2.5rem; height: 2.5rem; flex: none; }
-.bar nav { display: flex; gap: 1.1rem; margin-left: auto; }
-.bar nav a { color: var(--muted); text-decoration: none; font-size: 1.05rem; white-space: nowrap; }
-.bar nav a:hover, .bar nav a[aria-current="page"] { color: var(--ink); }
+.bar nav { display: flex; align-items: center; gap: 0.4rem; margin-left: auto; }
+.bar nav a, .nav-top { color: var(--muted); text-decoration: none; font: inherit; font-size: 1.05rem; line-height: 1.6; white-space: nowrap; }
+.nav-top { border: 0; background: none; padding: 0.3rem 0.7rem; cursor: pointer; }
+.bar nav a:hover, .bar nav a[aria-current="page"], .nav-top:hover, .nav-group.open .nav-top, .nav-top[data-current] { color: var(--ink); }
+.nav-group { position: relative; }
+.nav-group .nav-top::after { content: ''; display: inline-block; width: 0.4em; height: 0.4em; margin-left: 0.5em; vertical-align: 0.18em; border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+.nav-group ul { display: none; position: absolute; top: calc(100% + 0.5rem); left: 0; min-width: 12rem; margin: 0; padding: 0.4rem; list-style: none; background: #1a241d; border: 1px solid var(--line-gold); border-radius: var(--radius); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4); }
+.nav-group ul::before { content: ''; position: absolute; inset: -0.6rem 0 100%; }   /* keeps the mouse on the group between button and list */
+.nav-group.open ul { display: block; }
+.nav-group li a { display: block; padding: 0.4rem 0.8rem; border-radius: 2px; }
+.nav-group li a:hover { background: rgba(255, 255, 255, 0.07); }
+.bar .nav-group li a[aria-current="page"] { box-shadow: none; text-decoration: underline; text-decoration-color: var(--brass); text-underline-offset: 0.3em; }
 .bar nav a[aria-current="page"] { box-shadow: inset 0 -1px 0 var(--brass); }
 .lang { display: flex; border: 1px solid var(--line); border-radius: var(--radius); padding: 3px; gap: 2px; }
 .lang button { border: none; background: none; color: var(--muted); font: inherit; font-size: 0.85rem; letter-spacing: 0.08em; padding: 0.15rem 0.65rem; border-radius: 2px; cursor: pointer; }
@@ -123,11 +132,18 @@ footer nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; margin-left: au
 footer a { color: var(--muted); }
 footer small { flex-basis: 100%; font-size: 0.85rem; opacity: 0.8; }
 
-@media (max-width: 1200px) {
+@media (max-width: 900px) {
     .bar nav { display: none; }
     .menu { display: inline-flex; margin-left: auto; font: inherit; background: none; border: 1px solid var(--line); color: var(--ink); border-radius: var(--radius); padding: 0.3rem 0.9rem; cursor: pointer; }
     .bar.open { border-radius: var(--radius); flex-wrap: wrap; }
-    .bar.open nav { display: flex; flex-direction: column; gap: 0.6rem; flex-basis: 100%; order: 10; padding: 0.6rem 0.4rem 0.8rem; }
+    .bar.open nav { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 0.8rem 1rem; flex-basis: 100%; order: 10; padding: 0.8rem 0.4rem; }
+    /* Everything visible at once: the group names become headings, no second tap. */
+    .nav-group .nav-top { pointer-events: none; padding: 0 0 0.2rem; color: var(--brass); font-family: var(--display); letter-spacing: 0.08em; }
+    .nav-group .nav-top::after { display: none; }
+    .nav-group ul, .nav-group.open ul { display: block; position: static; min-width: 0; padding: 0; background: none; border: 0; box-shadow: none; }
+    .nav-group ul::before { display: none; }
+    .nav-group li a { padding: 0.4rem 0; white-space: normal; }
+    .bar nav > a.nav-top { grid-column: 1 / -1; padding: 0.6rem 0 0; border-top: 1px solid var(--line); }
 }
 @media (max-width: 720px) {
     .bar .discord { display: none; }

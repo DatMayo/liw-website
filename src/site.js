@@ -13,14 +13,14 @@ export const STATUS_URL = 'https://log.playliw.com/status.json';
 
 export const SITE_TEXT = {
     de: {
-        nav_menu: 'Menü', nav_game: 'Das Spiel', nav_species: 'Arten', nav_join: 'Einstieg', nav_rules: 'Regeln',
+        nav_menu: 'Menü', nav_game: 'Das Spiel', nav_about: 'Worum es geht', nav_species: 'Arten', nav_play: 'Mitspielen', nav_faq: 'Häufige Fragen', nav_join: 'Einstieg', nav_rules: 'Regeln',
         nav_dev: 'Entwicklung', nav_keys: 'Tasten', nav_handbook: 'Handbuch', nav_scenes: 'Einblicke',
         imprint: 'Impressum', privacy: 'Datenschutz', nav_status: 'Server-Status',
         disclaimer: 'Life In Wilderness ist ein Fanprojekt und steht in keiner Verbindung zu Rockstar Games oder Take-Two Interactive.',
         credit_mark: 'Wolf im Siegel: Grafik von Freepik.',
     },
     en: {
-        nav_menu: 'Menu', nav_game: 'The game', nav_species: 'Species', nav_join: 'Join', nav_rules: 'Rules',
+        nav_menu: 'Menu', nav_game: 'The game', nav_about: 'What it is about', nav_species: 'Species', nav_play: 'Play', nav_faq: 'FAQ', nav_join: 'Join', nav_rules: 'Rules',
         nav_dev: 'Development', nav_keys: 'Controls', nav_handbook: 'Handbook', nav_scenes: 'Insights',
         imprint: 'Imprint', privacy: 'Privacy', nav_status: 'Server status',
         disclaimer: 'Life In Wilderness is a fan project and is not affiliated with Rockstar Games or Take-Two Interactive.',
