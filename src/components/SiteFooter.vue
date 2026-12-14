@@ -6,7 +6,6 @@ import { DISCORD_URL, SITE_TEXT } from '../site.js';
 import { lang } from '../lang.js';
 
 const props = defineProps({
-    home: { type: Boolean, default: false },
     fixedLang: { type: String, default: '' },
 });
 const s = computed(() => SITE_TEXT[props.fixedLang || lang.value] || SITE_TEXT.de);
@@ -22,10 +21,8 @@ const s = computed(() => SITE_TEXT[props.fixedLang || lang.value] || SITE_TEXT.d
         <SiteLink to="/handbuch">{{ s.nav_handbook }}</SiteLink>
         <SiteLink to="/kulissen">{{ s.nav_scenes }}</SiteLink>
         <SiteLink to="/status">{{ s.nav_status }}</SiteLink>
-        <a v-if="home" href="#top">{{ s.imprint }}</a>
-        <SiteLink v-else to="/#top">{{ s.imprint }}</SiteLink>
-        <a v-if="home" href="#top">{{ s.privacy }}</a>
-        <SiteLink v-else to="/#top">{{ s.privacy }}</SiteLink>
+        <SiteLink to="/impressum">{{ s.imprint }}</SiteLink>
+        <SiteLink to="/datenschutz">{{ s.privacy }}</SiteLink>
         <a :href="DISCORD_URL" target="_blank" rel="noopener">Discord</a>
       </nav>
       <small>{{ s.disclaimer }} {{ s.credit_mark }}</small>

@@ -60,9 +60,10 @@ src/
   components/              SiteBar (Leiste, Menü auf kleinen Bildschirmen, Sprachumschalter), SiteFooter,
                            PageHero (Nachthimmel-Kopf), SiteLink (Link auf eine andere Seite, ohne Neuladen)
   pages/                   HomePage (/), KeysPage (/tasten), HandbookPage (/handbuch), ScenesPage (/kulissen),
-                           TrailerDocPage (/trailer-werkzeug, /trailer-tool), NotFoundPage (404)
+                           LegalPage (/impressum, /datenschutz), TrailerDocPage (/trailer-werkzeug, /trailer-tool), NotFoundPage (404)
   data/home.js             Texte der Startseite (T.de / T.en) und die Arten (SPECIES, Bilder)
   data/keys.js             Tastenbelegung: Texte, ACTIONS, Controller (PAD), Tastatur-Reihen (ROWS)
+  data/legal.js            Impressum und Datenschutzerklärung (DE/EN), Stand in UPDATED
   data/handbook.js         Texte der Handbuch-Seite, Kapitel-Symbole (ICONS) und das Einsammeln der Kapitel
   handbook/                ein Kapitel des Handbuchs je Datei (<Reihenfolge>-<id>.js)
   kulissen/                eine Simulation je Datei, siehe src/kulissen/README.md
@@ -93,6 +94,9 @@ bewusst nirgends verlinkt und haben `noindex, nofollow`.
   kommen aus `liw_species` des Server-Repos. Die Bilder (`IMAGES`) kommen von RedM Forge (redm-forge.com).
 - Die Tasten stehen in `src/data/keys.js` in `ACTIONS` (Taste, Gruppe, Texte je Sprache), der Controller in `PAD`;
   Quelle ist `docs/STEUERUNG.md` im Server-Repo.
+- Impressum und Datenschutzerklärung stehen in `src/data/legal.js`. Die Datenschutzerklärung beschreibt, was Website,
+  Spielserver, Panel, Voice-Chat und Mailserver wirklich tun: Kommt ein Dienst dazu oder ändert sich eine Speicherdauer,
+  dort anpassen und `UPDATED` ändern.
 - Titel und Beschreibung (Meta) einer Seite stehen oben in ihrer Komponente (`usePageHead`).
 - Die Discord-Einladung steht in `DISCORD_URL` (`src/site.js`), die Verbindungsadresse in `CONNECT_URL` und im Text `s4`.
 - Trailer-Doku: `src/content/trailer-werkzeug.html` (DE) und `src/content/trailer-tool.html` (EN); Bilder unter
@@ -160,7 +164,6 @@ Inhaltsverzeichnis. Deep Links wie `/handbuch#life-memorials` funktionieren beim
 ## Offen
 
 - Regeln (Vorschlag, durch die echten ersetzen)
-- Impressum und Datenschutz als eigene Seiten
 - Screenshots aus dem Spiel (Hintergrund oben, je Art)
 
 ## Voice: LiW Voice und Plugin

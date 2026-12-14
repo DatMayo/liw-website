@@ -222,7 +222,7 @@ onUnmounted(() => clearTimeout(copyTimer));
     </div>
   </main>
 
-  <SiteFooter home />
+  <SiteFooter />
 </template>
 
 <style>
